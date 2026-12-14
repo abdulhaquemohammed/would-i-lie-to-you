@@ -7,3 +7,4 @@ data/lie_history.json
 data/*.tmp
 .DS_Store
 _to_delete/
+WILTY.zip
